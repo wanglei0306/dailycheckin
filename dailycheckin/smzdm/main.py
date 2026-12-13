@@ -101,7 +101,8 @@ class SMZDM(CheckIn):
                 "Accept-Encoding": "gzip, deflate, br",
             }
             response = requests.post(url=url, headers=headers).json()
-            response_info = requests.get(url=infourl, headers=headers).text
+            # response_info = requests.get(url=infourl, headers=headers).text
+            response_info = ""
             _ = requests.get(url=rewardurl, headers=headers).json()
             name = (
                 str(
